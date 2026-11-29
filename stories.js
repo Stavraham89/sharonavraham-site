@@ -76,14 +76,14 @@ const STORY = {
 "title": "Hand of Inspiration",
 "text": "The crew before the name: a hamsa of wood and light at Burning Man.",
 "img": "art-installations/05.jpg",
-"href": "project.html#hand",
+"href": "project-hand.html",
 "tag": "2013"
 },
 {
 "title": "Forest of Creation",
 "text": "The first temple at Midburn, a forest of towers.",
 "img": "art-installations/08.jpg",
-"href": "project.html#forest",
+"href": "project-forest.html",
 "tag": "2014"
 },
 {
@@ -104,7 +104,7 @@ const STORY = {
 "title": "Borderland Effigy",
 "text": "A wooden effigy for the Nordic burn in Denmark.",
 "img": "art-installations/01.jpg",
-"href": "project.html#borderland",
+"href": "project-borderland.html",
 "tag": "2017"
 }
 ]
@@ -238,7 +238,7 @@ const STORY = {
 "h": "Every Day Heroes",
 "p": [
 "I kept asking myself who we choose to admire. We know the names of the rich and the famous. Every Day Heroes is a series of portraits of Israeli and Palestinian activists who have given their lives to non-violent resistance, often at real personal risk, and whose names rarely make the news.",
-"I photographed each of them in a place that belongs to their work: a hill above the villages, a separation wall, a harbour. Sami Awad is one of them. Years later we built a camp together at Midburn, [Spank Al Yahood](project.html#forbidden). [See the portraits](series.html#every-day-heroes)."
+"I photographed each of them in a place that belongs to their work: a hill above the villages, a separation wall, a harbour. Sami Awad is one of them. Years later we built a camp together at Midburn, [Spank Al Yahood](project-forbidden.html). [See the portraits](series.html#every-day-heroes)."
 ]
 },
 {
@@ -344,7 +344,7 @@ const STORY = {
 "t": "text",
 "h": "Where it grows",
 "p": [
-"The camera and the gatherings come from the same place. The people I photograph in the street are often the people I later build with: in [ELHAM](project.html#elham), at [Falahi](project.html#falahi) with Palestinian farmers, and in the camps we built at the burns. The rest of my photography lives in the [photo series](project.html#series)."
+"The camera and the gatherings come from the same place. The people I photograph in the street are often the people I later build with: in [ELHAM](project-elham.html), at [Falahi](project-falahi.html) with Palestinian farmers, and in the camps we built at the burns. The rest of my photography lives in the [photo series](project-series.html)."
 ]
 },
 {
@@ -450,7 +450,7 @@ const STORY = {
 "h": "In the street",
 "p": [
 "Some of the work is political, and I keep it in plain sight. In 2020 I photographed the protests on Balfour Street in Jerusalem every week and staged Shield of Democracy with the protesters. I made portraits of Israeli and Palestinian activists for Every Day Heroes, sat with Harun's family in the South Hebron Hills, and followed the Red Brigade through the street.",
-"That work has its own page: [Artivism](project.html#heroes). The series are [The Israeli Spring](series.html#israeli-spring), [Every Day Heroes](series.html#every-day-heroes), [Harun](series.html#harun), [Red Brigade](series.html#red-brigade) and [Red Sea](series.html#red-sea)."
+"That work has its own page: [Artivism](project-heroes.html). The series are [The Israeli Spring](series.html#israeli-spring), [Every Day Heroes](series.html#every-day-heroes), [Harun](series.html#harun), [Red Brigade](series.html#red-brigade) and [Red Sea](series.html#red-sea)."
 ]
 },
 {
@@ -500,7 +500,7 @@ const STORY = {
 "h": "Why do we choose to live together?",
 "p": [
 "The camera also took me into communities. In Auroville I found that belonging is a practice. At Kibbutz Samar the junkyard turned out to be the best picture of the place. At ADM in Amsterdam we ate shorba in an old shipyard, and at Tamera I photographed the Defend the Sacred gathering.",
-"These series became the start of [ToGather](project.html#togather), my research on how communities hold together. [Auroville](series.html#auroville), [Samar](series.html#samar), [ADM](series.html#adm), [Defend the Sacred](series.html#defend-the-sacred)."
+"These series became the start of [ToGather](project-togather.html), my research on how communities hold together. [Auroville](series.html#auroville), [Samar](series.html#samar), [ADM](series.html#adm), [Defend the Sacred](series.html#defend-the-sacred)."
 ]
 },
 {
@@ -720,11 +720,11 @@ const STORY = {
 "btn": [
 [
 "ELHAM, The Day After",
-"project.html#elham"
+"project-elham.html"
 ],
 [
 "Falahi",
-"project.html#falahi"
+"project-falahi.html"
 ],
 [
 "Write to me",
@@ -830,42 +830,42 @@ const STORY = {
 "title": "Kosmic Kamelz",
 "text": "A camp at Burning Man for burners from across the region. Where the circle first lived together.",
 "img": "ev-kamels/02.jpg",
-"href": "project.html#kamelz",
+"href": "project-kamelz.html",
 "tag": "From 2019"
 },
 {
 "title": "Spank Al Yahood",
 "text": "Our shared Israeli-Palestinian camp in the middle of Midburn.",
 "img": "ev-spank/02.jpg",
-"href": "project.html#forbidden",
+"href": "project-forbidden.html",
 "tag": "Midburn"
 },
 {
 "title": "Falahi",
 "text": "Palestinian farming heritage, food, music and healing, shared over a weekend on the land.",
 "img": "ev-falahi/08.jpg",
-"href": "project.html#falahi",
+"href": "project-falahi.html",
 "tag": "From 2021"
 },
 {
 "title": "Al-Qarya",
 "text": "A village built for three days in the Arava, with Palestinian identity at its centre.",
 "img": "ev-alqarya/04.jpg",
-"href": "project.html#alqarya",
+"href": "project-alqarya.html",
 "tag": "2022"
 },
 {
 "title": "Resilient Roots",
 "text": "Four weekends of resilience and trauma work for Israelis and Palestinians, after October 7.",
 "img": "ev-healing/01.jpg",
-"href": "project.html#healing",
+"href": "project-healing.html",
 "tag": "2024"
 },
 {
 "title": "The Lighthouse",
 "text": "A home on the Mediterranean where this work can rest and grow. Being built now.",
 "img": "lh-site/02.jpg",
-"href": "project.html#lighthouse",
+"href": "project-lighthouse.html",
 "tag": "Now"
 },
 {
@@ -913,7 +913,7 @@ const STORY = {
 ],
 [
 "The Lighthouse",
-"project.html#lighthouse"
+"project-lighthouse.html"
 ]
 ]
 }
@@ -985,11 +985,11 @@ const STORY = {
 ],
 [
 "ELHAM, The Day After",
-"project.html#elham"
+"project-elham.html"
 ],
 [
 "Resilient Roots",
-"project.html#healing"
+"project-healing.html"
 ]
 ]
 }
@@ -1057,15 +1057,15 @@ const STORY = {
 "btn": [
 [
 "Al-Qarya",
-"project.html#alqarya"
+"project-alqarya.html"
 ],
 [
 "ELHAM, The Day After",
-"project.html#elham"
+"project-elham.html"
 ],
 [
 "Kosmic Kamelz",
-"project.html#kamelz"
+"project-kamelz.html"
 ]
 ]
 }
@@ -1121,11 +1121,11 @@ const STORY = {
 ],
 [
 "ELHAM, The Day After",
-"project.html#elham"
+"project-elham.html"
 ],
 [
 "The Lighthouse",
-"project.html#lighthouse"
+"project-lighthouse.html"
 ]
 ]
 }
@@ -2190,7 +2190,7 @@ const STORY = {
 "title": "Tamera",
 "text": "Telling a peace village's story in its members' own words.",
 "img": "st-togather/09.jpg",
-"href": "project.html#tamera",
+"href": "project-tamera.html",
 "tag": "Portugal"
 },
 {
@@ -2367,14 +2367,14 @@ const STORY = {
 "title": "The LAB",
 "text": "Leadership, Action and Belonging: the programme I designed for the semester.",
 "img": "ev-lab/01.jpg",
-"href": "project.html#lab",
+"href": "project-lab.html",
 "tag": "Programme"
 },
 {
 "title": "Instagram",
 "text": "How I make reels and carousels for organisations.",
 "img": "arava-more/01.jpg",
-"href": "project.html#instagram",
+"href": "project-instagram.html",
 "tag": "Telling"
 },
 {
@@ -2464,7 +2464,7 @@ const STORY = {
 ],
 [
 "ToGather",
-"project.html#togather"
+"project-togather.html"
 ]
 ]
 }
@@ -2594,7 +2594,7 @@ const STORY = {
 "title": "Somewhere",
 "text": "A camp in the enchanted forest of the Portuguese burn.",
 "img": "kamels-more/01.jpg",
-"href": "project.html#somewhere",
+"href": "project-somewhere.html",
 "tag": "Portugal, 2024"
 },
 {
@@ -3011,7 +3011,7 @@ const STORY = {
 ],
 [
 "Synesthesia",
-"project.html#synesthesia"
+"project-synesthesia.html"
 ]
 ]
 }
@@ -3203,7 +3203,7 @@ const STORY = {
 "btn": [
 [
 "Read ToGather",
-"project.html#togather"
+"project-togather.html"
 ],
 [
 "Write to me",
@@ -3298,7 +3298,7 @@ const STORY = {
 "btn": [
 [
 "See all installations",
-"project.html#installations"
+"project-installations.html"
 ],
 [
 "Write to me",
@@ -3522,7 +3522,7 @@ const STORY = {
 {
 "title": "Hand of Inspiration",
 "text": "A 20-foot hamsa of wood and light, Midburn's first project at Burning Man.",
-"href": "project.html#hand",
+"href": "project-hand.html",
 "tag": "2013"
 },
 {
@@ -3536,14 +3536,14 @@ const STORY = {
 "title": "Fugara",
 "text": "The collective of makers that grew out of the early Midburn crews.",
 "img": "fugara/05.jpg",
-"href": "project.html#fugara",
+"href": "project-fugara.html",
 "tag": "2014 to 2018"
 },
 {
 "title": "Spank Al Yahood",
 "text": "An Israeli and Palestinian camp at Midburn.",
 "img": "st-midburn/11.jpg",
-"href": "project.html#forbidden",
+"href": "project-forbidden.html",
 "tag": "2019 to 2022"
 }
 ]
@@ -3805,14 +3805,14 @@ const STORY = {
 "title": "Hand of Inspiration",
 "text": "A 20-foot hamsa of wood and light, Midburn's first project at Burning Man.",
 "img": "art-installations/05.jpg",
-"href": "project.html#hand",
+"href": "project-hand.html",
 "tag": "2013 · Burning Man"
 },
 {
 "title": "Forest of Creation",
 "text": "The first temple at Midburn: towers built as trees taken apart and joined again.",
 "img": "art-installations/08.jpg",
-"href": "project.html#forest",
+"href": "project-forest.html",
 "tag": "2014 · Midburn"
 },
 {
@@ -3826,14 +3826,14 @@ const STORY = {
 "title": "Swirl",
 "text": "Five moving light cubes telling a story from space to man to machine.",
 "img": "art-installations/11.jpg",
-"href": "project.html#fugara",
+"href": "project-fugara.html",
 "tag": "2016 Jerusalem · 2018 Cascais"
 },
 {
 "title": "Borderland Effigy",
 "text": "A wooden hand with its fingers raised, built to burn at the Nordic burn.",
 "img": "art-installations/02.jpg",
-"href": "project.html#borderland",
+"href": "project-borderland.html",
 "tag": "2017 · Denmark"
 }
 ]
@@ -3863,7 +3863,7 @@ const STORY = {
 ],
 [
 "Fugara",
-"project.html#fugara"
+"project-fugara.html"
 ]
 ]
 }
@@ -3915,7 +3915,7 @@ const STORY = {
 "btn": [
 [
 "See all installations",
-"project.html#installations"
+"project-installations.html"
 ],
 [
 "Write to me",
@@ -4016,7 +4016,7 @@ const STORY = {
 "btn": [
 [
 "See all installations",
-"project.html#installations"
+"project-installations.html"
 ],
 [
 "Write to me",
