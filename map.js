@@ -128,7 +128,7 @@ function drawMycelium(svg, { onOpen, compact } = {}) {
   const nodeG = el("g", { class: "nodes" });
   svg.addEventListener("pointerdown", e => { if (e.pointerType === "touch" && !e.target.closest(".node")) focus(null); });
   for (const n of nodes) {
-    const a = el("a", { href: n.p.href || `project.html#${n.p.ref || n.p.id}`, class: "node" + (n.p.small ? " small" : ""), "data-id": n.p.id }, nodeG);
+    const a = el("a", { href: n.p.href || `project-${n.p.ref || n.p.id}.html`, class: "node" + (n.p.small ? " small" : ""), "data-id": n.p.id }, nodeG);
     n.hit = el("rect", { fill: "transparent" }, a);   // one hit area covering dot and label, so moving between them never flickers
     el("circle", { cx: n.x, cy: n.y, r: 11, fill: "none", stroke: col(n.p.doors[0]), "stroke-width": 1, class: "ring" }, a);
     el("circle", { cx: n.x, cy: n.y, r: n.p.small ? 3.2 : 4.5, fill: col(n.p.doors[0]), class: "core" }, a);

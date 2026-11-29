@@ -309,7 +309,7 @@ const drawn = () => mycDrawn(DOOR);
 const SERIES = DOOR !== "see" ? DOOR_ITEMS[DOOR].map(([id, group]) => { const p = P[id], f = COVER[id] ? COVER[id].split("/")[2] : (p.media || [])[0], ph = f ? (MEDIA[f] || []) : [];
     const cover = COVER[id] || (ph[0] && `img/w/${f}/${ph[0][0]}`) || p.img || drawn();
     return { id, group, title: p.title, sub: p.role, place: [p.years, p.place].filter(Boolean).join(", "), text: (p.text || [p.essence])[0],
-      n: ph.length || (p.photos || []).length, cover, size: ph[0] ? [ph[0][1], ph[0][2]] : [1000, 1300], href: `project.html#${id}`, verb: "View project" }; })
+      n: ph.length || (p.photos || []).length, cover, size: ph[0] ? [ph[0][1], ph[0][2]] : [1000, 1300], href: `project-${id}.html`, verb: "View project" }; })
   : SERIES_TEXT.map(t => { const f = t.folders[0], first = (MEDIA[f] || [])[0] || ["01.jpg", 1400, 1000];
   return { id: t.id, group: t.group, title: t.title, sub: t.sub, place: t.place, text: t.essay[0] || "",
     n: t.folders.reduce((k, g) => k + (MEDIA[g] || []).length, 0),

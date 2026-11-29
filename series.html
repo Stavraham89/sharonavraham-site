@@ -157,7 +157,7 @@ function seriesPage() {
       <h1>${esc(S.title)}</h1>
       ${S.sub ? `<p class="sub">${esc(S.sub)}</p>` : ""}
       ${S.link ? `<a class="follow" href="${S.link[1]}" target="_blank" rel="noopener">${esc(S.link[0])}</a>` : ""}
-      ${S.group === "ToGather" ? `<a class="follow" href="project.html#togather">Part of ToGather, my research on how communities hold together</a>` : ""}
+      ${S.group === "ToGather" ? `<a class="follow" href="project-togather.html">Part of ToGather, my research on how communities hold together</a>` : ""}
     </header>
     <section class="walk" id="walk">${html}</section>
     <section class="invite"><p>Curating a show, or looking for prints?</p><a class="btn" href="contact.html?w=${S.id}#see">Write to me about the work</a></section>

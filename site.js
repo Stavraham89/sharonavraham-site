@@ -1,7 +1,7 @@
 // Shared chrome (menu, footer) and the two templates: a door page and a project page.
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const here = location.pathname.split("/").pop() || "index.html";
-const projUrl = p => p.link && !p.link.startsWith("http") && p.link !== "#" ? p.link : `project.html#${p.ref || p.id}`;
+const projUrl = p => p.link && !p.link.startsWith("http") && p.link !== "#" ? p.link : `project-${p.ref || p.id}.html`;   // per-project pages from tools/seo.py, so shared links get their own preview
 const dots = p => p.doors.map((d, i) => `<i class="dot ${d}${i ? " hollow" : ""}" title="${DOORS[d].name}"></i>`).join("");
 
 const HOME = { label: "Sharon Avraham", href: "./" };
@@ -58,7 +58,9 @@ const PROOF = {
 
 // Project page: same template for everything, filled from data.js
 function projectPage() {
-  const p = P[location.hash.slice(1)];
+  const p = P[location.hash.slice(1)] || P[document.body.dataset.id];
+  // old project.html#id links: show the shareable address, so a copied URL previews this project
+  if (p && here === "project.html") history.replaceState(null, "", `project-${p.id}.html`);
   if (!p) { trail(document.querySelector("header.top"), [HOME, { label: "Not found" }]);
     document.querySelector("main").innerHTML = `<section class="case-head"><div><h1>This project isn't here.</h1><p class="ess">The link may be old. <a href="./">Go to the homepage</a> or <a href="contact.html">write to me</a>.</p></div></section>`; return; }
   const d = p.doors[0];

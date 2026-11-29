@@ -241,7 +241,7 @@ const QUESTIONS = [
   "Why do we choose to live together?",
   "What does it mean to belong?",
 ];
-const FRUIT_LINKS = {"Future Play": "project.html#futureplay", "Substack": "project.html#substack", "Instagram": "project.html#instagram", "Artivism": "see.html?group=Artivism", "Photo stories": "see.html?group=Photo%20stories", "Portraits": "see.html?group=Portraits", "Personal projects": "see.html?group=Personal%20projects", "Shield of Democracy": "series.html#israeli-spring", "Every Day Heroes": "series.html#every-day-heroes", "Dead Sea": "series.html#dead-sea", "Auroville": "series.html#auroville", "Midburn": "project.html#midburn", "Fugara": "project.html#fugara", "David's Farm": "project.html#farm", "ELHAM": "project.html#elham", "ToGather": "project.html#togather", "Spank Al Yahood": "project.html#forbidden", "Synesthesia": "project.html#synesthesia", "The Spaceholder's Compass": "project.html#compass", "Tamera": "project.html#tamera", "Arava Institute": "project.html#arava"};
+const FRUIT_LINKS = {"Future Play": "project-futureplay.html", "Substack": "project-substack.html", "Instagram": "project-instagram.html", "Artivism": "see.html?group=Artivism", "Photo stories": "see.html?group=Photo%20stories", "Portraits": "see.html?group=Portraits", "Personal projects": "see.html?group=Personal%20projects", "Shield of Democracy": "series.html#israeli-spring", "Every Day Heroes": "series.html#every-day-heroes", "Dead Sea": "series.html#dead-sea", "Auroville": "series.html#auroville", "Midburn": "project-midburn.html", "Fugara": "project-fugara.html", "David's Farm": "project-farm.html", "ELHAM": "project-elham.html", "ToGather": "project-togather.html", "Spank Al Yahood": "project-forbidden.html", "Synesthesia": "project-synesthesia.html", "The Spaceholder's Compass": "project-compass.html", "Tamera": "project-tamera.html", "Arava Institute": "project-arava.html"};
 const THREADS = [
   { d: "see",    color: "--see",    fruits: ["Artivism", "Photo stories", "Portraits", "Personal projects"] },
   { d: "build",  color: "--build",  fruits: ["Midburn", "ELHAM", "ToGather"] },
@@ -559,7 +559,7 @@ function stripItems(d) {
   if (d === "see") return SERIES_TEXT.filter(t => ART.includes(t.group)).slice(0, 14).map(t => { const m = (MEDIA[t.folders[0]] || [])[0];
     return { title: t.title, sub: t.group, href: `series.html#${t.id}`, cover: CURATED_COVERS.includes(t.id) ? `img/${t.id}.jpg` : m ? `img/w/${t.folders[0]}/${m[0]}` : "" }; });
   return DOOR_ITEMS[d].map(([id, group]) => { const p = P[id], cov = (DOOR_COVER[d] || {})[id], f = (p.media || [])[0], m = f && (MEDIA[f] || [])[0];
-    return { title: p.title, sub: group, href: `project.html#${id}`, cover: cov || (m ? `img/w/${f}/${m[0]}` : p.img || "") }; });
+    return { title: p.title, sub: group, href: `project-${id}.html`, cover: cov || (m ? `img/w/${f}/${m[0]}` : p.img || "") }; });
 }
 document.getElementById("foot").innerHTML = `<q>${THROUGHLINE.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]))}</q><nav><a href="about.html">About</a><a href="press.html">Press</a><a href="https://www.instagram.com/sharon.avraham_/" target="_blank" rel="noopener">Instagram</a><a href="https://jointogatherproject.substack.com" target="_blank" rel="noopener">Substack</a><a href="contact.html">Write to me</a></nav>`;
 document.getElementById("strips").innerHTML = ["see", "build", "gather", "tell"].map(d => { const door = DOORS[d], url = door.url;
