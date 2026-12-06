@@ -74,8 +74,8 @@ const PROJECTS = [
   { id: "farm", title: "David's Farm", years: "2012–2023", role: "Founder of the community lab, host", place: "Ein Vered, Israel", media: ["farm-life"],   // Sharon: one drone view, one with the horses, then mostly the events and people
    
     doors: ["build", "gather"], img: "img/p/farm-1.jpg",
-    essence: "My family's horse farm in Ein Vered, opened for over a decade as a community lab for art, shared living and self-governance.",
-    text: ["Ein Vered was a quiet village and our home carried its own rhythm. For eleven years I opened the farm as a lab: residencies, workshops and long dinners where artists, activists and neighbours practised governing something together. It was also where Midburn's first operations happened.",
+    essence: "My family's horse ranch in Ein Vered, which grew into a community centre, Midburn's first base, an art collective's workshop and a meeting place for Israelis and Palestinians, until it closed in 2023.",
+    text: ["Ein Vered was a quiet village and our home carried its own rhythm. For eleven years I opened the farm as a lab: residencies, workshops and long dinners where artists, activists and friends practised governing something together. It was also where Midburn's first operations happened.",
       "Most of what happened there happened together: art builds for the burn, fire nights, long tables, performances on the little stage, parties that went until morning, and days of planting and building in the field."],
     photos: ["img/p/farm-1.jpg", "img/p/farm-2.jpg", "img/p/farm-3.jpg", "img/p/farm-4.jpg"],
     facts: [["11", "years"], ["1", "kitchen table"]],

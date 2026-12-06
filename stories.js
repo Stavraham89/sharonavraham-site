@@ -3034,11 +3034,50 @@ const STORY = {
 ]
 },
 {
+"t": "steps",
+"h": "The farm, year by year",
+"items": [
+[
+"Before 2012",
+"Family farm and horse ranch. My father builds a horse ranch beside the house my grandmother made a home in."
+],
+[
+"2012",
+"A community centre. The gates open: artists rent the old buildings as studios and homes, and the workshop is open to anyone building something."
+],
+[
+"2012–2014",
+"Midburn's first base. Meetings in the living room, art builds in the field and a market on the lawn, up to the first Midburn in 2014."
+],
+[
+"2014–2018",
+"An art collective. Fugara, which grew out of Midburn, makes the farm its workshop."
+],
+[
+"2019",
+"My father and I in The Observer, a music video by Gili Portal filmed on the farm."
+],
+[
+"2020",
+"An experimental ground. During COVID people come to live and work here, and we try out new ways of sharing a place."
+],
+[
+"2021–2023",
+"A peace centre. Gatherings of Israelis and Palestinians, with music, food, workshops and cultural evenings."
+],
+[
+"2023",
+"The community space closes."
+]
+]
+},
+{
 "t": "photos",
 "s": [
-"small-farm/01.jpg"
+"small-farm/01.jpg",
+"small-farm/02.jpg"
 ],
-"cap": "My father and my grandmother at home, from my series HOME, David's Farm."
+"cap": "My father and grandmother at the kitchen table, and my grandmother at home. From my series HOME, David's Farm."
 },
 {
 "t": "text",
@@ -3052,51 +3091,47 @@ const STORY = {
 "t": "photos",
 "s": [
 "farm-life/02.jpg",
-"st-farm/03.jpg"
+"st-farm/01.jpg"
 ],
-"cap": "The horses, the dogs and the arena, and two horses grazing on the lawn."
-},
-{
-"t": "photos",
-"s": [
-"st-farm/01.jpg",
-"st-farm/02.jpg"
-],
-"cap": "A mare with her newborn foal in the stable, April 2014, and a portrait."
+"cap": "Riding in the arena with the dogs, and a mare with her newborn foal, April 2014."
 },
 {
 "t": "text",
 "h": "Opening the gates",
 "p": [
-"For over a decade I developed my family's farm as a community lab. People came to make art, live together, and learn how to run things themselves. Artists rented the old buildings as studios and homes, and the workshop was open to whoever was building something.",
+"For over a decade I developed my family's farm as a community lab. People came to make art, live together, and learn how to run things themselves. Artists rented the old buildings as studios and homes, and the workshop was open to whoever was building something."
+]
+},
+{
+"t": "photos",
+"s": [
+"farm-more/03.jpg"
+],
+"cap": "The long table under the pergola, where most things started."
+},
+{
+"t": "text",
+"h": "Midburn's first home",
+"p": [
 "It started with Midburn. From 2012 the farm was the main base for Midburn's early work: meetings in the living room, art builds in the field, a Midburn market on the lawn, and a decompression week after the desert."
 ]
 },
 {
 "t": "photos",
 "s": [
-"st-farm/04.jpg",
-"st-farm/05.jpg"
-],
-"cap": "Drawing Midburn's 2014 effigy full size in the living room, and cutting it out in the field, April 2014."
-},
-{
-"t": "photos",
-"s": [
+"st-farm/05.jpg",
 "st-farm/06.jpg",
-"st-farm/07.jpg",
 "st-farm/08.jpg"
 ],
-"cap": "The Midburn market on the farm lawn, April 2014, and a giant chair in the field."
+"cap": "Cutting out Midburn's 2014 effigy in the field, the Midburn market on the lawn, and a giant chair in the field, April 2014."
 },
 {
 "t": "photos",
 "s": [
-"farm-life/10.jpg",
-"farm-life/07.jpg",
-"farm-life/12.jpg"
+"farm-life/03.jpg",
+"farm-life/10.jpg"
 ],
-"cap": "Building in the field: structures for the burn, frames and pallets, many hands."
+"cap": "Building in the field: climbing a dome frame, and structures going up in the spring."
 },
 {
 "t": "text",
@@ -3132,18 +3167,30 @@ const STORY = {
 "t": "photos",
 "s": [
 "farm-life/05.jpg",
-"farm-life/08.jpg"
+"farm-life/13.jpg"
 ],
-"cap": "Dinners at the farm, outside and in."
+"cap": "Long tables at the farm, outside and in."
 },
 {
 "t": "photos",
 "s": [
 "farm-life/04.jpg",
-"farm-life/06.jpg",
-"farm-life/09.jpg"
+"farm-life/09.jpg",
+"farm-life/11.jpg"
 ],
-"cap": "Fire nights and the little stage."
+"cap": "Fire nights, fire spinning, and dancing until morning."
+},
+{
+"t": "text",
+"h": "My father and me, 2019",
+"p": [
+"In 2019 the musician Gili Portal filmed the video for The Observer on the farm, and my father and I are in it."
+]
+},
+{
+"t": "film",
+"yt": "i8vZ14iujJA",
+"cap": "Gili Portal, The Observer (2019), filmed on the farm with my father and me."
 },
 {
 "t": "text",
@@ -3155,33 +3202,31 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"st-farm/13.jpg",
-"st-farm/16.jpg"
+"st-farm/16.jpg",
+"st-farm/14.jpg"
 ],
-"cap": "Building and woodworking at the farm, 2023."
-},
-{
-"t": "photos",
-"s": [
-"st-farm/14.jpg",
-"st-farm/15.jpg"
-],
-"cap": "The tree house and the garden, 2023."
+"cap": "Woodworking, and the tree house, 2023."
 },
 {
 "t": "text",
-"h": "Where people met",
+"h": "A peace centre",
 "p": [
-"As more of my work went into shared life between Israelis and Palestinians, many of those gatherings happened on the farm as well: circles on the lawn, shared meals, workshops, nights around the fire. Nobody had to be anything in particular to sit at the table."
+"In its last years the farm became a meeting place for Israelis and Palestinians, and a small cultural centre around it: circles on the lawn, shared meals, music, workshops and nights around the fire. The Resilient Roots weekends for Israeli and Palestinian activists met here too. Nobody had to be anything in particular to sit at the table."
 ]
 },
 {
 "t": "photos",
 "s": [
-"st-farm/17.jpg",
-"farm-more/03.jpg"
+"st-farm/17.jpg"
 ],
-"cap": "A circle on the lawn under the dome frame, January 2023, and the long table under the pergola."
+"cap": "A circle on the lawn under the dome frame, January 2023."
+},
+{
+"t": "text",
+"h": "Closing the gates",
+"p": [
+"In 2023 the community space closed. A place where Israelis and Palestinians met was flagged and attacked, and it was forced to shut down. Part of it was on me: I never brought the neighbours in, and a place the village did not want could not last. I wrote about it in [Make sure your project is even wanted](https://jointogatherproject.substack.com/p/make-sure-your-project-is-even-wanted)."
+]
 },
 {
 "t": "text",

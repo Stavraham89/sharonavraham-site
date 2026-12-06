@@ -460,7 +460,10 @@ const SERIES_TEXT = [
    "small-farm"
   ],
   "people": {},
-  "link": null
+  "link": [
+   "The farm's story, from horse ranch to peace centre",
+   "project-farm.html"
+  ]
  },
  {
   "id": "the-village-people",
