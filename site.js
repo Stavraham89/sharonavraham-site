@@ -190,12 +190,13 @@ function journeyHTML(p, st, hero) {
       used.add(o.id); h = h.slice(0, i) + `<a class="jl ${o.doors[0]}" href="${projUrl(o)}">${n}</a>` + h.slice(i + n.length); }
     return h; };
   let k = 0;
-  const pic = (s, cap) => `<button class="jp" type="button" data-i="${k++}" data-cap="${esc(cap || "")}" aria-label="Enlarge photo${cap ? `: ${esc(cap)}` : ""}"><img src="img/w/${s}" alt="${esc(cap || p.title)}" loading="lazy"${dim(s)}></button>`;
+  const ratio = s => { const m = dim(s).match(/\d+/g); return m ? (m[0] / m[1]).toFixed(3) : 1.5; };   // each photo keeps its own shape in a row
+  const pic = (s, cap) => `<button class="jp" type="button" style="--r:${ratio(s)}" data-i="${k++}" data-cap="${esc(cap || "")}" aria-label="Enlarge photo${cap ? `: ${esc(cap)}` : ""}"><img src="img/w/${s}" alt="${esc(cap || p.title)}" loading="lazy"${dim(s)}></button>`;
   const B = {
     text: b => `${b.h ? `<h2>${esc(b.h)}</h2>` : ""}${(b.p || []).map(t => `<p>${linked(t)}</p>`).join("")}`,
     photos: b => `<figure class="n${Math.min(3, b.s.length)}"><div class="grid">${b.s.slice(0, 3).map(s => pic(s, b.cap)).join("")}</div>${b.cap ? `<figcaption>${esc(b.cap)}</figcaption>` : ""}</figure>`,
     quote: b => `<blockquote>“${esc(b.q)}”${b.by ? `<cite>${esc(b.by)}</cite>` : ""}</blockquote>`,
-    film: b => `<figure>${b.yt ? `<button class="yt" data-yt="${b.yt}" aria-label="Play: ${esc(b.cap || p.title)}"><img src="https://i.ytimg.com/vi/${b.yt}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></button>`
+    film: b => `<figure>${b.yt ? `<button class="yt" data-yt="${b.yt}" aria-label="Play: ${esc(b.cap || p.title)}"><img src="https://i.ytimg.com/vi/${b.yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy"><span class="play"></span></button>`
       : `<video controls playsinline preload="none" aria-label="${esc(b.cap || p.title)}"${b.poster ? ` poster="${b.poster}"` : ""}><source src="${b.src}" type="video/mp4"></video>`}${b.cap ? `<figcaption>${esc(b.cap)}</figcaption>` : ""}</figure>`,
     steps: b => `${b.h ? `<h2>${esc(b.h)}</h2>` : ""}<ol>${(b.items || []).map(([t, v]) => `<li><b>${esc(t)}</b><span>${linked(v)}</span></li>`).join("")}</ol>`,
     cards: b => `${b.h ? `<h2>${esc(b.h)}</h2>` : ""}<div class="cards">${(b.items || []).map(c => { const ext = /^https?:/.test(c.href || ""), src = c.img ? (/^https?:/.test(c.img) ? c.img : `img/w/${c.img}`) : "";

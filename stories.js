@@ -3074,10 +3074,9 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"small-farm/01.jpg",
-"small-farm/02.jpg"
+"small-farm/01.jpg"
 ],
-"cap": "My father and grandmother at the kitchen table, and my grandmother at home. From my series HOME, David's Farm."
+"cap": "My father and my grandmother at the kitchen table. From my series HOME, David's Farm."
 },
 {
 "t": "text",
@@ -3090,10 +3089,17 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"farm-life/02.jpg",
+"gal-farm/01.jpg",
 "st-farm/01.jpg"
 ],
-"cap": "Riding in the arena with the dogs, and a mare with her newborn foal, April 2014."
+"cap": "One of the ranch horses, and a mare with her newborn foal, April 2014."
+},
+{
+"t": "photos",
+"s": [
+"gal-farm/02.jpg"
+],
+"cap": "Morning chores in the stable."
 },
 {
 "t": "text",
@@ -3105,9 +3111,24 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"farm-more/03.jpg"
+"gal-farm/05.jpg"
 ],
-"cap": "The long table under the pergola, where most things started."
+"cap": "Planting at a gardening workshop on the farm."
+},
+{
+"t": "photos",
+"s": [
+"gal-farm/07.jpg",
+"gal-farm/08.jpg"
+],
+"cap": "A birthday and a bonfire at the end of a workshop day."
+},
+{
+"t": "photos",
+"s": [
+"gal-farm/12.jpg"
+],
+"cap": "A face sculpted in earth at the Bezalel workshop on the farm."
 },
 {
 "t": "text",
@@ -3119,19 +3140,24 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"st-farm/05.jpg",
-"st-farm/06.jpg",
-"st-farm/08.jpg"
+"st-farm/05.jpg"
 ],
-"cap": "Cutting out Midburn's 2014 effigy in the field, the Midburn market on the lawn, and a giant chair in the field, April 2014."
+"cap": "Cutting out Midburn's 2014 effigy in the field, April 2014."
 },
 {
 "t": "photos",
 "s": [
-"farm-life/03.jpg",
-"farm-life/10.jpg"
+"gal-farm/09.jpg",
+"gal-farm/10.jpg"
 ],
-"cap": "Building in the field: climbing a dome frame, and structures going up in the spring."
+"cap": "The Midburn market on the farm, in the spring flowers."
+},
+{
+"t": "photos",
+"s": [
+"gal-farm/11.jpg"
+],
+"cap": "An aerialist at the Midburn market."
 },
 {
 "t": "text",
@@ -3143,18 +3169,24 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"st-farm/09.jpg",
-"st-farm/10.jpg"
+"st-farm/12.jpg"
 ],
-"cap": "Fugara build weekends on the farm field, spring 2015."
+"cap": "Clearing the field for the Mad Hatter, July 2015."
 },
 {
 "t": "photos",
 "s": [
-"st-farm/12.jpg",
-"st-farm/11.jpg"
+"gal-farm/13.jpg"
 ],
-"cap": "Clearing the field, and the Mad Hatter, July 2015."
+"cap": "The Mad Hatter, Fugara's party in the field, July 2015."
+},
+{
+"t": "photos",
+"s": [
+"gal-farm/14.jpg",
+"gal-farm/15.jpg"
+],
+"cap": "The Mad Hatter after dark: the giant chair at dusk, and fire dancing."
 },
 {
 "t": "text",
@@ -3166,19 +3198,16 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"farm-life/05.jpg",
-"farm-life/13.jpg"
+"farm-life/05.jpg"
 ],
-"cap": "Long tables at the farm, outside and in."
+"cap": "A long table at the farm."
 },
 {
 "t": "photos",
 "s": [
-"farm-life/04.jpg",
-"farm-life/09.jpg",
-"farm-life/11.jpg"
+"gal-farm/16.jpg"
 ],
-"cap": "Fire nights, fire spinning, and dancing until morning."
+"cap": "Fixing things on a quiet Yom Kippur, 2016."
 },
 {
 "t": "text",
@@ -3202,24 +3231,40 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"st-farm/16.jpg",
 "st-farm/14.jpg"
 ],
-"cap": "Woodworking, and the tree house, 2023."
+"cap": "The tree house, 2023."
 },
 {
 "t": "text",
 "h": "A peace centre",
 "p": [
-"In its last years the farm became a meeting place for Israelis and Palestinians, and a small cultural centre around it: circles on the lawn, shared meals, music, workshops and nights around the fire. The Resilient Roots weekends for Israeli and Palestinian activists met here too. Nobody had to be anything in particular to sit at the table."
+"In its last years the farm became a meeting place for Israelis and Palestinians, and a small cultural centre around it: circles on the lawn, shared meals, music, workshops and nights around the fire. The Resilient Roots weekends for Israeli and Palestinian activists met here too. Nobody had to be anything in particular to sit at the table.",
+"In August 2023 we held Ma La Vashti under the eucalyptus trees: henna, embroidered thobes, keffiyehs and dabke."
 ]
 },
 {
 "t": "photos",
 "s": [
-"st-farm/17.jpg"
+"gal-farm/17.jpg"
 ],
-"cap": "A circle on the lawn under the dome frame, January 2023."
+"cap": "Ma La Vashti, August 2023."
+},
+{
+"t": "photos",
+"s": [
+"gal-farm/18.jpg",
+"gal-farm/22.jpg"
+],
+"cap": "Henna before the evening, and a circle of flowers laid out on the ground."
+},
+{
+"t": "photos",
+"s": [
+"gal-farm/19.jpg",
+"gal-farm/21.jpg"
+],
+"cap": "Embroidered thobes and dabke under the trees."
 },
 {
 "t": "text",
@@ -3227,6 +3272,13 @@ const STORY = {
 "p": [
 "In 2023 the community space closed. A place where Israelis and Palestinians met was flagged and attacked, and it was forced to shut down. Part of it was on me: I never brought the neighbours in, and a place the village did not want could not last. I wrote about it in [Make sure your project is even wanted](https://jointogatherproject.substack.com/p/make-sure-your-project-is-even-wanted)."
 ]
+},
+{
+"t": "photos",
+"s": [
+"gal-farm/04.jpg"
+],
+"cap": "The road home at sunset."
 },
 {
 "t": "text",
