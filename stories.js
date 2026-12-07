@@ -3239,32 +3239,31 @@ const STORY = {
 "t": "text",
 "h": "A peace centre",
 "p": [
-"In its last years the farm became a meeting place for Israelis and Palestinians, and a small cultural centre around it: circles on the lawn, shared meals, music, workshops and nights around the fire. The Resilient Roots weekends for Israeli and Palestinian activists met here too. Nobody had to be anything in particular to sit at the table.",
-"In August 2023 we held Ma La Vashti under the eucalyptus trees: henna, embroidered thobes, keffiyehs and dabke."
+"In its last years the farm became a meeting place for Israelis and Palestinians, and a small cultural centre around it: circles on the lawn, shared meals, music, workshops and nights around the fire. The Resilient Roots weekends for Israeli and Palestinian activists met here too. Nobody had to be anything in particular to sit at the table."
 ]
 },
 {
 "t": "photos",
 "s": [
-"gal-farm/17.jpg"
+"gal-farm/25.jpg"
 ],
-"cap": "Ma La Vashti, August 2023."
+"cap": "“No one is free until we are all free”, in English and Arabic."
 },
 {
 "t": "photos",
 "s": [
-"gal-farm/18.jpg",
-"gal-farm/22.jpg"
+"gal-farm/23.jpg",
+"gal-farm/24.jpg"
 ],
-"cap": "Henna before the evening, and a circle of flowers laid out on the ground."
+"cap": "The hall by day and by night: a workshop circle, and a concert."
 },
 {
 "t": "photos",
 "s": [
-"gal-farm/19.jpg",
-"gal-farm/21.jpg"
+"gal-farm/26.jpg",
+"gal-farm/27.jpg"
 ],
-"cap": "Embroidered thobes and dabke under the trees."
+"cap": "A talk under the tree in the tent, and painting a mural on the lawn."
 },
 {
 "t": "text",
