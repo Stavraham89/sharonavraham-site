@@ -3140,9 +3140,9 @@ const STORY = {
 {
 "t": "photos",
 "s": [
-"st-farm/05.jpg"
+"gal-farm/28.jpg"
 ],
-"cap": "Cutting out Midburn's 2014 effigy in the field, April 2014."
+"cap": "Decompression week on the farm, June 2016: everyone up on the container."
 },
 {
 "t": "photos",
